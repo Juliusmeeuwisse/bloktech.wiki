@@ -1,6 +1,6 @@
 ### Concept
 
-Ik ga een matching app maken die mensen matched op
+Ik ga een matching app maken die mensen matched op hoe pittig zij hun eten eten.
 
 **5 Job Stories:**
 
