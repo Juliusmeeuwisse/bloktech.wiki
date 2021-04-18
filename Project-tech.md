@@ -12,7 +12,7 @@ Wanneer ik een match heb, wil ik notificaties ontvangen, zodat ik op tijd kan re
 
 Wanneer ik de matching app open, wil ik inloggen, zodat ik weer verder kan op mijn oude account.
 
-Wanneer ik de 
+Wanneer ik mijn locatie wil toevoegen, wil ik dat ik hem automatisch aan kan toevoegen, zodat ik hem niet zelf hoef te zoeken.
 
 **Mijn gekozen job story:** "Wanneer ik de matching app open, wil ik inloggen, zodat ik weer verder kan op mijn oude account.
 
@@ -23,5 +23,5 @@ Wanneer ik de
 * account gegevens
 * wachtwoord
 * informatie over hoe pittig je je eten eet
-* 
+* locatie
 
