@@ -2,7 +2,7 @@
 
 Ik ga een matching app maken die mensen matched op
 
-5 Job Stories:
+**5 Job Stories:**
 
 Wanneer ik ..., wil ik, zodat ik ..
 
@@ -12,7 +12,7 @@ Wanneer ik de app gebruik, wil
 
 Wanneer ik de matching app open, wil ik inloggen, zodat ik weer verder kan op mijn oude account
 
-Requirements list:
+**Requirements list:**
 
 - Inloggen/uitloggen
 - account gegevens
