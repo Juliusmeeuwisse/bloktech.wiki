@@ -8,12 +8,15 @@ Wanneer ik ..., wil ik, zodat ik ..
 
 Wanneer ik de app gebruik, wil ik filteren op bepaalde criteria, zodat ik mensen vind die passen bij mij.
 
-Wanneer ik de app gebruik, wil
+Wanneer ik een match heb, wil ik notificaties ontvangen, zodat ik op tijd kan reageren.
 
-Wanneer ik de matching app open, wil ik inloggen, zodat ik weer verder kan op mijn oude account
+Wanneer ik de matching app open, wil ik inloggen, zodat ik weer verder kan op mijn oude account.
+
+Wanneer ik de 
 
 **Requirements list:**
 
+- Registreren
 - Inloggen/uitloggen
 - account gegevens
 - wachtwoord
