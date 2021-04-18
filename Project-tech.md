@@ -14,11 +14,14 @@ Wanneer ik de matching app open, wil ik inloggen, zodat ik weer verder kan op mi
 
 Wanneer ik de 
 
+**Mijn gekozen job story:** "Wanneer ik de matching app open, wil ik inloggen, zodat ik weer verder kan op mijn oude account.
+
 **Requirements list:**
 
-- Registreren
-- Inloggen/uitloggen
-- account gegevens
-- wachtwoord
-- informatie over hoe pittig je je eten eet
+* Registreren
+* Inloggen/uitloggen
+* account gegevens
+* wachtwoord
+* informatie over hoe pittig je je eten eet
+* 
 
