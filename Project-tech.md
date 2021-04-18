@@ -1,6 +1,6 @@
 ### Concept
 
-Ik ga een matching app maken die mensen matched op hoe pittig zij hun eten eten.
+Ik ga een matching app maken die mensen matched op hoe pittig zij hun eten eten. De target audience is heel breed, eigenlijk elk persoon die wilt daten kan gebruik maken van de app.
 
 **5 Job Stories:**
 
