@@ -17,5 +17,6 @@ Wanneer ik de matching app open, wil ik inloggen, zodat ik weer verder kan op mi
 - Inloggen/uitloggen
 - account gegevens
 - wachtwoord
+- informatie over hoe pittig je eten is
 
 
