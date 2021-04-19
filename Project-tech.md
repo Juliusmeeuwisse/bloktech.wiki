@@ -29,4 +29,8 @@ Wanneer ik ..., wil ik, zodat ik ..
 * locatie
 
 ### Wireflow
-
+![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/wireflow1.jpg)
+![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/wireflow2.jpg)
+![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/wireflow3.jpg)
+![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/wireflow4.jpg)
+![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/wireflow5.jpg)
