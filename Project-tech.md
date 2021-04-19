@@ -34,3 +34,5 @@ Wanneer ik ..., wil ik, zodat ik ..
 ![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/wireflow3.jpg)
 ![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/wireflow4.jpg)
 ![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/wireflow5.jpg)
+
+### Mijn eerste ontwerp voor de interface
