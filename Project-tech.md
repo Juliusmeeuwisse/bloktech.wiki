@@ -6,15 +6,15 @@ Ik ga een matching app maken die mensen matched op favoriete muziek genre, dit g
 
 Wanneer ik ..., wil ik, zodat ik ..
 
-* Wanneer ik de MuziekMatch app gebruik, wil ik een account kunnen maken, zodat ik weer kan inloggen en gevonden kan worden door mensen.
+* Wanneer ik de MuziekMatch app gebruik, wil ik een account kunnen maken, zodat ik later weer kan inloggen en gevonden kan worden door mensen.
 
 * Wanneer ik een match heb, wil ik notificaties ontvangen, zodat ik op tijd kan reageren.
 
-* Wanneer ik de matching app open, wil ik inloggen, zodat ik weer verder kan op mijn oude account.
+* Wanneer ik op het profiel van een match kijk, wil ik hun recente luisteractiviteit kunnen zien, om zo meer informatie te krijgen over wat zij dagelijks luisteren.
 
-* Wanneer ik mijn locatie wil toevoegen, wil ik dat ik hem automatisch aan kan toevoegen, zodat ik hem niet zelf hoef te zoeken.
+* Wanneer ik mijn account heb gemaakt, wil ik mijn spotify kunnen koppelen, zodat anderen nog specifieker kunnen zien wat ik luister.
 
-* Wanneer ik de app open, wil ik voorkeuren opgeven, zodat mijn de matches matchen met mijn voorkeuren.
+* Wanneer ik een account heb gemaakt en mijn muziek genres heb gekozen, wil ik nog verder kunnen kiezen wat voor mensen ik vind, zodat ik niet alleen mensen vind die precies hetzelfde luisteren.
 
 **Mijn gekozen job story:** "Wanneer ik de MuziekMatch app gebruik, wil ik een account kunnen maken, zodat ik weer kan inloggen en gevonden kan worden door mensen"
 
