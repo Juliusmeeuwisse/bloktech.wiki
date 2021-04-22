@@ -16,8 +16,9 @@ Wanneer ik ..., wil ik, zodat ik ..
 
 * Wanneer ik een account heb gemaakt en mijn muziek genres heb gekozen, wil ik nog verder kunnen kiezen wat voor mensen ik vind, zodat ik niet alleen mensen vind die precies hetzelfde luisteren.
 
-**Mijn gekozen job story:** "Wanneer ik de MuziekMatch app gebruik, wil ik een account kunnen maken, zodat ik weer kan inloggen en gevonden kan worden door mensen"
+**(Veranderd)Eerste gekozen job story:** "Wanneer ik de MuziekMatch app gebruik, wil ik een account kunnen maken, zodat ik weer kan inloggen en gevonden kan worden door mensen"
 
+**Nieuwe echte job story** "Wanneer ik de app open, wil ik mensen kunnen liken, zodat mijn likes op een overzichtelijke lijst komen te staan**
 **Requirements list:**
 
 * Registreren
