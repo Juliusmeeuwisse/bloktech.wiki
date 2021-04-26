@@ -6,4 +6,10 @@ Templating engines zijn programma's die helpen met het bouwen van templates. Dez
 
 Ik heb gekeken naar verschillende templating engines en de voor- en nadelen tegen elkaar gewogen.
 
-Onderzochte engines.
+###Onderzochte Templating engines
+
+* Pug
+
+* Handlebars
+
+* EJS
