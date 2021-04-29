@@ -1,9 +1,9 @@
 ## Concept
 * [Ideas & Concept](https://github.com/Juliusmeeuwisse/bloktech/wiki/Ideas-&-Concept)
-* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Job Stories](https://github.com/Juliusmeeuwisse/bloktech/wiki/Jobstories)
+* [Requirements](https://github.com/Juliusmeeuwisse/bloktech/wiki/requirements)
+* [Interface](https://github.com/Juliusmeeuwisse/bloktech/wiki/interface)
+* [Design & Styling](https://github.com/Juliusmeeuwisse/bloktech/wiki/design)
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
