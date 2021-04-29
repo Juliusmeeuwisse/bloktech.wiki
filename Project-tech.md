@@ -18,7 +18,8 @@ Wanneer ik ..., wil ik, zodat ik ..
 
 **(Veranderd)Eerste gekozen job story:** "Wanneer ik de MuziekMatch app gebruik, wil ik een account kunnen maken, zodat ik weer kan inloggen en gevonden kan worden door mensen"
 
-**Nieuwe echte job story:** "Wanneer ik de app open, wil ik mensen kunnen liken of disliken, zodat mijn likes op een overzichtelijke lijst komen te staan"**
+**Nieuwe echte job story:** "Wanneer ik de app open, wil ik mensen kunnen liken of disliken, zodat mijn likes op een overzichtelijke lijst komen te staan" 
+Ik heb deze job story gekozen omdat:
 
 **Requirements list:**
 
