@@ -13,3 +13,7 @@ Ik heb gekeken naar verschillende templating engines en de voor- en nadelen tege
 * Handlebars
 
 * EJS
+
+Gekozen Templating engine:
+
+EJS
