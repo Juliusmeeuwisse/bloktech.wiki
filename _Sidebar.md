@@ -6,20 +6,20 @@
 * [Design & Styling](https://github.com/Juliusmeeuwisse/bloktech/wiki/design)
 
 ## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Version Control](https://github.com/Juliusmeeuwisse/bloktech/wiki/git)
+* [Text Editor](https://github.com/Juliusmeeuwisse/bloktech/wiki/editor)
+* [Command Line](https://github.com/Juliusmeeuwisse/bloktech/wiki/cli)
+* [Coding standards](https://github.com/Juliusmeeuwisse/bloktech/wiki/standards)
+* [Linters](https://github.com/Juliusmeeuwisse/bloktech/wiki/linters)
+* [Deployment](https://github.com/Juliusmeeuwisse/bloktech/wiki/deployment)
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Templating engine](https://github.com/Juliusmeeuwisse/bloktech/wiki/templating)
+* [Database structure](https://github.com/Juliusmeeuwisse/bloktech/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts](https://github.com/Juliusmeeuwisse/bloktech/wiki/javascript)
+* [Component](https://github.com/Juliusmeeuwisse/bloktech/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Feedback](https://github.com/Juliusmeeuwisse/bloktech/wiki/feedback)
+* [Progress](https://github.com/Juliusmeeuwisse/bloktech/wiki/progress)
+* [Resources](https://github.com/Juliusmeeuwisse/bloktech/wiki/resources)
