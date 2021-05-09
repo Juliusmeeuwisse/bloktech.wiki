@@ -1,7 +1,7 @@
 5 Job Stories:
 
 Wanneer ik ..., wil ik, zodat ik ..
-
+po
 * Wanneer ik de MuziekMatch app gebruik, wil ik een account kunnen maken, zodat ik later weer kan inloggen en gevonden kan worden door mensen.
 
 * Wanneer ik een match heb, wil ik notificaties ontvangen, zodat ik op tijd kan reageren.
