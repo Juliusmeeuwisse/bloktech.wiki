@@ -12,12 +12,19 @@
 * [Coding standards](https://github.com/Juliusmeeuwisse/bloktech/wiki/standards)
 * [Linters](https://github.com/Juliusmeeuwisse/bloktech/wiki/linters)
 * [Deployment](https://github.com/Juliusmeeuwisse/bloktech/wiki/deployment)
+
 ## Server-side
 * [Templating engine](https://github.com/Juliusmeeuwisse/bloktech/wiki/templating)
 * [Database structure](https://github.com/Juliusmeeuwisse/bloktech/wiki/database)
+
 ## Client-side
 * [JavaScript concepts](https://github.com/Juliusmeeuwisse/bloktech/wiki/javascript)
 * [Component](https://github.com/Juliusmeeuwisse/bloktech/wiki/component)
+
+## Front-end Development
+* [Feedback](https://github.com/Juliusmeeuwisse/bloktech/wiki/progressive)
+* [Progress](https://github.com/Juliusmeeuwisse/bloktech/wiki/scope)
+* [Resources](https://github.com/Juliusmeeuwisse/bloktech/wiki/context)
 
 ## Meta 
 * [Feedback](https://github.com/Juliusmeeuwisse/bloktech/wiki/feedback)
