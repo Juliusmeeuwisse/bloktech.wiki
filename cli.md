@@ -1,4 +1,5 @@
 # Command Line Interface
+Een command line interface wordt tegenwoordig vaak vervangen door een GUI die hetezelfde weergeeft maar dan versimpeld en mooier. Maar een 
 Ik gebruikte eerst de standaard terminal van MacOS maar ben toen na tips van vrienden de terminal in VSCode gaan gebruiken. Voor mij werkt deze helemaal perfect. 
 
 ## Ondervonden problemen

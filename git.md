@@ -1,9 +1,9 @@
 # Git strategy
 ### Hoe commit en push ik?
+Ik commit en push via de terminal in VSCode. De wiki pas ik local aan omdat ik het fijn vindt om markdown te schrijven in vscode.
 
 ### Wat zet ik in mijn commit messages?
 In mijn commit messages zet ik wat ik echt belangrijk vindt. Dit houdt in "Wat ik heb toegevoegd, wat ik heb gedaan, wat ik af en dus werkend heb gemaakt".
-
 
 Algemene regels voor commit messages:
 * Als je een onderwerp en een bericht hebt, schrijf deze dan los van elkaar door middel van een lege regel.
@@ -16,7 +16,7 @@ Algemene regels voor commit messages:
 Ik commit iniedergeval zo vaak mogelijk. Maar natuurlijk voordat ik stop met werken op een dag commit ik altijd. Ook commit ik als ik een onderdeel werkend heb en als ik een substentieel stuk van bijvoorbeeld mijn wiki af heb.
 
 ### Version Control
-Version control wordt overal in development gebruik
+Version control wordt overal in development gebruikt, en werkt meestal op de manier die op de afbeelding hieronder staat. De 
 ![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/gitflow.svg)
 
 

@@ -1,0 +1,2 @@
+# Refactoring
+Refactoren betekent code aanpassen qua uiterlijk, maar niet qua werking. Je verandert de code zodat het makkelijker leesbaar wordt, waardoor andere mensen en jij zelf sneller problemen of andere dingen terug kunt vinden in de code.

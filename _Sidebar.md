@@ -6,12 +6,13 @@
 * [Design & Styling](https://github.com/Juliusmeeuwisse/bloktech/wiki/design)
 
 ## Configuration
-* [Version Control](https://github.com/Juliusmeeuwisse/bloktech/wiki/git)
+* [Git Strategy](https://github.com/Juliusmeeuwisse/bloktech/wiki/git)
 * [Text Editor](https://github.com/Juliusmeeuwisse/bloktech/wiki/editor)
 * [Command Line](https://github.com/Juliusmeeuwisse/bloktech/wiki/cli)
 * [Coding standards](https://github.com/Juliusmeeuwisse/bloktech/wiki/standards)
 * [Linters](https://github.com/Juliusmeeuwisse/bloktech/wiki/linters)
 * [Deployment](https://github.com/Juliusmeeuwisse/bloktech/wiki/deployment)
+* [Refactoring](https://github.com/Juliusmeeuwisse/bloktech/wiki/refactoring)
 
 ## Server-side
 * [Templating engine](https://github.com/Juliusmeeuwisse/bloktech/wiki/templating)
@@ -22,9 +23,9 @@
 * [Component](https://github.com/Juliusmeeuwisse/bloktech/wiki/component)
 
 ## Front-end Development
-* [Feedback](https://github.com/Juliusmeeuwisse/bloktech/wiki/progressive)
-* [Progress](https://github.com/Juliusmeeuwisse/bloktech/wiki/scope)
-* [Resources](https://github.com/Juliusmeeuwisse/bloktech/wiki/context)
+* [Progressive Enhancement](https://github.com/Juliusmeeuwisse/bloktech/wiki/progressive)
+* [Scope](https://github.com/Juliusmeeuwisse/bloktech/wiki/scope)
+* [Context](https://github.com/Juliusmeeuwisse/bloktech/wiki/context)
 
 ## Meta 
 * [Feedback](https://github.com/Juliusmeeuwisse/bloktech/wiki/feedback)

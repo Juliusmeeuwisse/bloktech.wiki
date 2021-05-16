@@ -15,19 +15,20 @@ De hoofdprincipes van progressive enhancement zijn:
 * Verbeterd gedrag voor de app wordt door een extern javascript link beschikbaar gemaakt
 * De opties die gebruikers maken in hun web browser worden gerespecteerd en dus niet verandert.
 
-Progressive Enhancement houdt in dat je je website opbouwt uit drie lagen.
+Progressive Enhancement op je website bestaat uit drie lagen, namelijk:
 
 laag 1: HTML
 Laag 2: CSS
 Laag 3: JAVASCRIPT
+![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/taartstukje.webp)
 
 ## Progressive Enhancement in de echte wereld
 ![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/electricdoor.jpeg)
 
-In de echte wereld komt progressive enhancement ook in grote maten voor. Kijk maar eens naar deze deur, het is gewoon zoals iedereen het weet een automatisch opengaande deur. Maar wat fijn is aan deze deur is dat zelfs als de stroom uitvalt of het automatische systeem stuk gaat, de deur simpelweg alsnog functioneert als deur. Er zit een hendel aan want zo kennen mensen een deur en dat is dus de eerste laag, dan heb je daar overheen een laag die bestaat uit het elektrische systeem, die inprincipe alleen maar voor comfort zorgt.
+In de echte wereld komt progressive enhancement ook in grote maten voor. Kijk maar eens naar deze deur, het is gewoon zoals iedereen het weet een automatisch opengaande deur. Maar wat fijn is aan deze deur is dat zelfs als de stroom uitvalt of het automatische systeem stuk gaat, de deur simpelweg alsnog functioneert als deur. Er zit een hendel aan want zo kennen mensen een deur en dat is dus de eerste laag, dan heb je daar overheen een laag die bestaat uit het elektrische systeem, die in principe alleen maar voor comfort zorgt.
 
 ## Progressive Enchancement in mijn applicatie
-In mijn applicatie is progressive enhancement te vinden in de drie lage, HTML, CSS en Javascript.
+In mijn applicatie is progressive enhancement te vinden in de drie lage, HTML, CSS en Javascript. Ik begon met de rauwe HTML, vervolgens maakte ik dit mooier door middel van CSS en daarna maakte ik 
 
 ## Gebruikte bronnen
 * https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
