@@ -1,10 +1,10 @@
 # Templating
-### Wat zijn templating engines nou eigenlijk? 
+## Wat zijn templating engines nou eigenlijk? 
 Templating engines zijn programma's die helpen met het bouwen van templates. Deze templates bevatten database informatie die omgezet is in nette leesbare informatie.
 
 Ik heb gekeken naar verschillende templating engines en de voor- en nadelen tegen elkaar op gewogen.
 
-### Onderzochte Templating engines
+## Onderzochte Templating engines
 Ik heb gekeken naar verschillende templating engines en de voor- en nadelen tegen elkaar op gewogen. Ik heb naar Pug, Handlebars en EJS gekeken, omdat deze drie naast een paar anderen het meest gebruikt worden.
 
 
@@ -17,8 +17,8 @@ Ik heb gekeken naar verschillende templating engines en de voor- en nadelen tege
 * Handlebars
 + Je hoeft geen javascript logica te schrijven
 + Veel documentatie door groot aantal gebruikers
--
--
+- Moeilijke documentatie
+- Weinig support van text editors
 
 * EJS
 Voordelen:
@@ -26,9 +26,18 @@ Voordelen:
 + Learningcurve is hierdoor heel erg klein
 + Sneller dan Handlebars en pug
 + Veel documentatie door groot aantal gebruikers
-- 
 
-Gekozen Templating engine:
+## Gekozen Templating engine:
 
 EJS
-Ik heb EJS gekozen omdat het voor mij de meest logische keuze leek. Dit omdat het gewoon HTML en Javascript is wat ik al goed kan. De learningcurve is dus zeer klein voor mij. Ook heeft EJS van 
+Ik heb EJS gekozen omdat het voor mij de meest logische keuze leek. Dit omdat het gewoon HTML en Javascript is wat ik al goed kan. De learningcurve is dus zeer klein voor mij. 
+
+Hier mijn punten voor de keuze van EJS over de andere twee templating engines samengevat:
+
+* Kleine learningcurve
+* Veel documentatie
+
+## Gebruikte bronnen:
+
+* https://www.slant.co/versus/181/184/~handlebars-js_vs_ejs
+* https://stackshare.io/ejs
