@@ -4,7 +4,8 @@ Linters zijn tools die ervoor zorgen dat je errors makkelijk en snel kan vinden.
 ## Onderzochte linters
 Ik heb voor mijn project gekeken naar drie linters: JSLint, ESLint en JSHint, dit omdat op verschillende plekken aangegeven werd dat dit de top drie javascript linters zijn.
 
-JSLint:
+### JSLint:
+
 \+ Automatisch geconfigureerd dus meteen gebruikbaar
 
 \- Geen mogelijkheid voor de gebruiker om het te configureren naar eigen smaak
@@ -15,7 +16,8 @@ JSLint:
 
 \- Je kunt geen eigen rules toevoegen
 
-ESLint:
+### ESLint:
+
 \+ Compleet configureerbaar
 
 \+ Je kunt eigen rules toevoegen
@@ -30,7 +32,8 @@ ESLint:
 
 \- Moet voor eerste gebruik, ingesteld worden
 
-JSHint:
+### JSHint:
+
 \+ Goede, behulpzame community
 
 \+ Makkelijk te configureren

@@ -5,7 +5,6 @@ Ik heb tijdens mijn onderzoek ook nog om mijn keuze te onderbouwen de drie Text 
 
 VScode:
 \+ Veel standaard ingebouwde features
-\+ 
 
 Brackets:
 

@@ -7,21 +7,31 @@ Ik heb gekeken naar verschillende templating engines en de voor- en nadelen tege
 
 * Pug
 Pug is een templating engine die vroeger bekend stond onder de naam "Jade". De templating engine gebruikt korte syntax waardoor het snel is in het gebruik en het er netjes uit ziet.
+
 \+ functioneert heel fijn
+
 \+ Logica schrijf je in native Javascript
+
 \- Middelgrote learningcurve
 
 * Handlebars
+
 \+ Je hoeft geen javascript logica te schrijven
+
 \+ Veel documentatie door groot aantal gebruikers
+
 \- Moeilijke documentatie
+
 \- Weinig support van text editors
 
 * EJS
-Voordelen:
+
 \+ Het is gewoon precies HTML en Javascript code zoals we die kennen
+
 \+ Learningcurve is hierdoor heel erg klein
+
 \+ Sneller dan Handlebars en pug
+
 \+ Veel documentatie door groot aantal gebruikers
 
 ## Gekozen Templating engine:
