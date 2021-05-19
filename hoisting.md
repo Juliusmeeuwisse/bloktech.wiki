@@ -3,7 +3,7 @@ Hoisting is een javascript mechanisme die er voor zorgt dat variabelen en functi
 
 Hieronder staan twee voorbeelden die beiden dezelfde uitkomst hebben. Dit werkt dus zo door hoisting, de variabelen worden naar de bovenkant van de scope verplaatst waardoor deze dus gebruikt kan worden voor zijn declaratie.
 
-**voorbeeld in js**
+**voorbeeld #1 in js**
 
 ```js
 test = "hallo"; // geef test de waarde hallo
@@ -14,6 +14,8 @@ elem.innerHTML = x;                     // laat "test" zien in het element
 var test; // declareer test
 ```
 
+**voorbeeld #2 in js**
+
 ```js
 var test; // declareer test
 test = hallo; // geef test de waarde hallo
@@ -22,7 +24,7 @@ elem = document.getElementById("randomElement"); // vind een element
 elem.innerHTML = x;                     // laat "test" zien in het element
 ```
 
-Bij beide is de uitkomst dus dat je hallo ziet in het HTML element
+Bij beide is de uitkomst dus dat je hallo ziet in het HTML element.
 
 ### Verschil bij Let en Const
 
