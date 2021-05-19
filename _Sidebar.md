@@ -22,6 +22,7 @@
 * [Component](https://github.com/Juliusmeeuwisse/bloktech/wiki/component)
 
 ## Front-end Development
+* [Code Plan](https://github.com/Juliusmeeuwisse/bloktech/wiki/codeplan)
 * [Progressive Enhancement](https://github.com/Juliusmeeuwisse/bloktech/wiki/progressive)
 * [Scope](https://github.com/Juliusmeeuwisse/bloktech/wiki/scope)
 * [Context](https://github.com/Juliusmeeuwisse/bloktech/wiki/context)
