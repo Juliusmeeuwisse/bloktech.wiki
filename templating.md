@@ -5,7 +5,8 @@ Templating engines zijn programma's die helpen met het bouwen van templates. Dez
 ## Onderzochte Templating engines
 Ik heb gekeken naar verschillende templating engines en de voor- en nadelen tegen elkaar op gewogen. Ik heb naar Pug, Handlebars en EJS gekeken, omdat deze drie naast een paar anderen het meest gebruikt worden.
 
-* Pug
+### Pug
+
 Pug is een templating engine die vroeger bekend stond onder de naam "Jade". De templating engine gebruikt korte syntax waardoor het snel is in het gebruik en het er netjes uit ziet.
 
 \+ functioneert heel fijn
@@ -14,7 +15,7 @@ Pug is een templating engine die vroeger bekend stond onder de naam "Jade". De t
 
 \- Middelgrote learningcurve
 
-* Handlebars
+### Handlebars
 
 \+ Je hoeft geen javascript logica te schrijven
 
@@ -24,7 +25,7 @@ Pug is een templating engine die vroeger bekend stond onder de naam "Jade". De t
 
 \- Weinig support van text editors
 
-* EJS
+### EJS
 
 \+ Het is gewoon precies HTML en Javascript code zoals we die kennen
 

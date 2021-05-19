@@ -12,8 +12,8 @@ Wanneer ik ..., wil ik, zodat ik ..
 
 * Wanneer ik een account heb gemaakt en mijn muziek genres heb gekozen, wil ik nog verder kunnen kiezen wat voor mensen ik vind, zodat ik niet alleen mensen vind die precies hetzelfde luisteren.
 
-(Veranderd) ### Eerste gekozen job story: "Wanneer ik de MuziekMatch app gebruik, wil ik een account kunnen maken, zodat ik weer kan inloggen en gevonden kan worden door mensen"
+(Veranderd) Eerste gekozen job story: "Wanneer ik de MuziekMatch app gebruik, wil ik een account kunnen maken, zodat ik weer kan inloggen en gevonden kan worden door mensen"
 
 ### Nieuwe echte job story: "Wanneer ik de app open, wil ik mensen kunnen liken of disliken, zodat mijn likes op een overzichtelijke lijst komen te staan" 
 
-Ik heb gewisseld van job story naar aanleiding van feedback waarin werd gezegd dat het inloggen erg moeilijk is om te maken. Ik heb daarom gekozen voor de like feature ook vind ik deze feature sowieso al gewoon interessant.
+Ik heb gewisseld van job story naar aanleiding van feedback waarin werd gezegd dat het inloggen erg moeilijk is om te maken. Ik heb daarom gekozen voor de like feature ook vind ik deze feature sowieso al gewoon interessant. Deze feature is dus wat makkelijker waardoor ik hoop meer de diepte in te kunnen gaan met mijn feature. Dus niet alleen de like feature maar ook wat andere dingen. Maar dit ga ik bekijken nadat ik zie hoeveel werk de rest is.

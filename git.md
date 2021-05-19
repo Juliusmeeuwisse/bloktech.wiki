@@ -16,9 +16,9 @@ Algemene regels voor commit messages:
 Ik commit iniedergeval zo vaak mogelijk. Maar natuurlijk voordat ik stop met werken op een dag commit ik altijd. Ook commit ik als ik een onderdeel werkend heb en als ik een substentieel stuk van bijvoorbeeld mijn wiki af heb.
 
 ### Version Control
-Version control wordt overal in development gebruikt, en werkt meestal op de manier die op de afbeelding hieronder staat. De 
-![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/gitflow.svg)
+Version control wordt overal in development gebruikt, en werkt meestal op de manier die op de afbeelding hieronder staat.
+<img src="https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/gitflow.svg" alt="gitflow visualisation" width="200">
 
 
 ### Gebruikte bronnen
-* https://chris.beams.io/posts/git-commit/
+* Commiting to git (31 augustus 2014) Geraadpleegd op 15 mei 2021, van https://chris.beams.io/posts/git-commit/
