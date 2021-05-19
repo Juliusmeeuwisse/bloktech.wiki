@@ -1,4 +1,3 @@
-# Codeplan
 ### Alleen HTML
 HTML zorgt voor de basis functionaliteit. In mijn applicatie zorgt de HTML er dus voor dat gebruikers de standaard app kunnen zien en gebruiken. Omdat ik de app voor iedereen beschikbaar wil maken, maak ik hem dus werkend met alleen HTML. 
 

@@ -1,5 +1,3 @@
-# Scope
-
 ### Wat is de Scope?
 
 Scope is een concept dat in de basis best lastig te begrijpen, maar als je het eenmaal leert kan je errors reduceren en goede code maken. Scope refereert naar welke variabelen, functies en objecten je kan bereiken in bepaalde stukken van de geschreven code.
@@ -65,7 +63,7 @@ De output van deze code is: appel en fruit. Het is dus een variabele met dezelfd
 
 Je hebt binnen de local scope twee scopes, namelijk de functie scope en block scope. Deze verschillen van elkaar doordat var, const en let anders reageren op block en functie ten opzichte van elkaar.
 
-** Verschil in var, const en let **
+**Verschil in var, const en let**
 
 Var en const+let verschillen van elkaar. Const en let zijn namelijk alleen toeganelijk binnen lokale scope (tenzij natuurlijk gedefinieerd in de globale scope). Var is overal in de code beschikbaar ook al staat hij gedefinieerd binnen een code blok. Dit gebeurt overigens alleen binnen een code blok. Binnen een functie staat var wel alleen binnen de scope.
 
