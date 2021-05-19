@@ -27,7 +27,7 @@ Laag 3: JAVASCRIPT
 
 ### Progressive Enhancement in de echte wereld
 
-![](https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/electricdoor.jpeg)
+<img src="https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/electricdoor.jpeg" alt="electric door" width="800">
 
 In de echte wereld komt progressive enhancement ook in grote maten voor. Kijk maar eens naar deze deur, het is gewoon zoals iedereen het weet een automatisch opengaande deur. Maar wat fijn is aan deze deur is dat zelfs als de stroom uitvalt of het automatische systeem stuk gaat, de deur simpelweg alsnog functioneert als deur. Er zit een hendel aan want zo kennen mensen een deur en dat is dus de eerste laag, dan heb je daar overheen een laag die bestaat uit het elektrische systeem, die in principe alleen maar voor comfort zorgt.
 
