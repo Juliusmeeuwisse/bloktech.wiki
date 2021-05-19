@@ -26,6 +26,8 @@
 * [Progressive Enhancement](https://github.com/Juliusmeeuwisse/bloktech/wiki/progressive)
 * [Scope](https://github.com/Juliusmeeuwisse/bloktech/wiki/scope)
 * [Context](https://github.com/Juliusmeeuwisse/bloktech/wiki/context)
+* [Hoisting](https://github.com/Juliusmeeuwisse/bloktech/wiki/hoisting)
+* [Closures](https://github.com/Juliusmeeuwisse/bloktech/wiki/closures)
 
 ## Meta 
 * [Feedback](https://github.com/Juliusmeeuwisse/bloktech/wiki/feedback)
