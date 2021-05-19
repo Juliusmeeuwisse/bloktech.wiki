@@ -47,5 +47,6 @@ Hier mijn punten voor de keuze van EJS over de andere twee templating engines sa
 
 ## Gebruikte bronnen:
 
-* https://www.slant.co/versus/181/184/~handlebars-js_vs_ejs
-* https://stackshare.io/ejs
+* Handlebars vs EJS (z.d.) Geraadpleegd op 15 mei 2021, van https://www.slant.co/versus/181/184/~handlebars-js_vs_ejs
+* Pug(JADE) vs EJS (z.d.) Geraadpleegd op 16 mei 2021, van https://www.slant.co/versus/184/185/~ejs_vs_pug-jade
+* EJS stackshare info (z.d.) Geraadpleegd op 16 mei 2021, van https://stackshare.io/ejs

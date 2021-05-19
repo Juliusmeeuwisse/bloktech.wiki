@@ -31,6 +31,8 @@ In de echte wereld komt progressive enhancement ook in grote maten voor. Kijk ma
 In mijn applicatie is progressive enhancement te vinden in de drie lage, HTML, CSS en Javascript. Ik begon met de rauwe HTML, vervolgens maakte ik dit mooier door middel van CSS en daarna maakte ik 
 
 ## Gebruikte bronnen
-* https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
-* https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+
+* Progressive Enhancement (z.d.) Geraadpleegd op 10 mei 2021, van https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+
+* What is PE and why it matters (26 november 2018) Geraadpleegd op 10 mei 2021, van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 

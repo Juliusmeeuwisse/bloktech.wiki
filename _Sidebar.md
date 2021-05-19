@@ -9,7 +9,6 @@
 * [Git Strategy](https://github.com/Juliusmeeuwisse/bloktech/wiki/git)
 * [Text Editor](https://github.com/Juliusmeeuwisse/bloktech/wiki/editor)
 * [Command Line](https://github.com/Juliusmeeuwisse/bloktech/wiki/cli)
-* [Coding standards](https://github.com/Juliusmeeuwisse/bloktech/wiki/standards)
 * [Linters](https://github.com/Juliusmeeuwisse/bloktech/wiki/linters)
 * [Deployment](https://github.com/Juliusmeeuwisse/bloktech/wiki/deployment)
 * [Refactoring](https://github.com/Juliusmeeuwisse/bloktech/wiki/refactoring)
