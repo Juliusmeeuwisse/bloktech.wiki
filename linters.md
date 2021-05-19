@@ -50,4 +50,5 @@ Formatters zijn plugins die ervoor zorgen dat je code mooi opgemaakt wordt in je
 
 ## Gebruikte bronnen
 * Homepage ESLint (z.d.) Geraadpleegd op 16 mei 2021, van https://eslint.org/
+
 * What are the best JS linting tools (6 mei 2021) Geraadpleegd op 16 mei 2021, van https://www.slant.co/topics/2411/~best-javascript-linting-tools
