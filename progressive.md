@@ -36,7 +36,7 @@ In mijn applicatie is progressive enhancement te vinden in de drie lage, HTML, C
 
 **HTML Laag**
 
-<img src="https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/withjs.png" alt=" page with html, css and js" width="200">
+<img src="https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/onlyhtml1.png" alt=" page with html, css and js" width="200">
 
 **HTML en CSS Laag**
 
