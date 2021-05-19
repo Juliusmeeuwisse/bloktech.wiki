@@ -4,19 +4,29 @@ Als text editor gebruik ik al sinds ik ben begonnen bij CMD, Visual studio code.
 Ik heb tijdens mijn onderzoek ook nog om mijn keuze te onderbouwen de drie Text editors (Brackets, VScode en Atom) tegen elkaar opgewogen
 
 VScode:
+
 \+ Veel standaard ingebouwde features
+
 \+ Heel snel
+
 \- Plugins voegen alleen features toe
 
 Brackets:
+
 \+ Mooie user interface
+
 \- Niet fijn voor back-end development
+
 \- Instellingen aanpassen gaat moeilijk
+
 \- Minder snel
 
 Atom:
+
 \+ Volledig aanpasbaar als het op plugins aankomt
+
 \- Minder snel en wordt steeds slomer
+
 \- Minder features out of the box
 
 Ik heb uiteindelijk dus toch weer gekozen voor Visual Studio Code omdat dat na mijn onderzoek ook het beste bij mij past. Ik houd erg van out of the box features en had er al ervaring mee dus het leek voor mij een logische keuze.
