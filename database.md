@@ -10,5 +10,7 @@ Ik heb tijdens het project gebruik gemaakt van 1 collection die staat in de data
 
 <img src="https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/databasestructuur.png" alt="database structure" width="600">
 
+Ik heb er voor gekozen om zelf een ID aan te maken per profiel omdat dit voor mij fijner werkt. Omdat dit al een String is en niet een objectID.
+
 ### Bronnen
 * Managed MongoDB Hosting | Database-as-a-Service. (2021). MongoDB. https://www.mongodb.com/cloud/atlas
