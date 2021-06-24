@@ -1,10 +1,9 @@
 # Database
-## Welke database software heb ik gebruikt?
+## Welke database service heb ik gebruikt?
 Ik heb tijdens project-tech gebruik gemaakt van een database op mongoDB. Ik maak gebruik van de cloud database atlas van MongoDB. Ook maak ik gebruik van MongoDB Compass, dit zorgt voor een super fijne en makkelijke database access.
 
-## Onderzochte Templating engines
-Ik heb gekeken naar verschillende templating engines en de voor- en nadelen tegen elkaar op gewogen. Ik heb naar Pug, Handlebars en EJS gekeken, omdat deze drie naast een paar anderen het meest gebruikt worden.
+## Onderzochte database services
+Ik heb gekeken naar verschillende database en de voor- en nadelen tegen elkaar op gewogen. Ik heb naar Pug, Handlebars en EJS gekeken, omdat deze drie naast een paar anderen het meest gebruikt worden.
 
-### Pug
-
-Pug is een templating engine die vroeger bekend stond onder de naam "Jade". De templating engine gebruikt korte syntax waardoor het snel is in het gebruik en het er netjes uit ziet.
+## Collections
+Ik heb tijdens het project gebruik gemaakt van 1 collection die staat in de database user. Ik heb de collection profiles genoemd. De Profiles collection bestaat uit een array van profielen van gebruikers. Elk van deze profielen heeft dezelfde keys met verschillende waardes gebaseerd op de gebruikers zelf. Ik heb bijvoorbeeld firstname, age & profilepicture.
