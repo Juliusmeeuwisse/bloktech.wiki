@@ -7,4 +7,4 @@ Ik heb gekeken naar verschillende database en de voor- en nadelen tegen elkaar o
 
 ## Collections
 Ik heb tijdens het project gebruik gemaakt van 1 collection die staat in de database user. Ik heb de collection profiles genoemd. De Profiles collection bestaat uit een array van profielen van gebruikers. Elk van deze profielen heeft dezelfde keys met verschillende waardes gebaseerd op de gebruikers zelf. Ik heb bijvoorbeeld firstname, age & profilepicture.
-<img src="https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/databasestructuur.png" alt="database structure" width="500">
+<img src="https://github.com/Juliusmeeuwisse/bloktech/blob/main/WikiImages/databasestructuur.png" alt="database structure" width="600">
