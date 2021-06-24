@@ -29,9 +29,6 @@
 * [Hoisting](https://github.com/Juliusmeeuwisse/bloktech/wiki/hoisting)
 * [Closures](https://github.com/Juliusmeeuwisse/bloktech/wiki/closures)
 
-## Back-end Development
-* [Database Structure](https://github.com/Juliusmeeuwisse/bloktech/wiki/database)
-
 ## Meta 
 * [Feedback](https://github.com/Juliusmeeuwisse/bloktech/wiki/feedback)
 * [Progress](https://github.com/Juliusmeeuwisse/bloktech/wiki/progress)
